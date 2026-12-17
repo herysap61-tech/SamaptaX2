@@ -1,0 +1,11 @@
+{
+  "name": "Samapta · Pelatih Tes Kesamaptaan",
+  "short_name": "Samapta",
+  "description": "Program latihan 16 minggu, timer interval, dan pencatat progres.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#121a15",
+  "theme_color": "#121a15",
+  "icons": [{ "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

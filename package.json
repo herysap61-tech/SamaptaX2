@@ -1,0 +1,25 @@
+{
+  "name": "samapta",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pelatih tes kesamaptaan jasmani: program 16 minggu, timer interval, dan pencatat progres.",
+  "scripts": {
+    "start": "npx --yes serve .",
+    "test": "node --test",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "npm run lint && npm run format:check && npm test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.3"
+  }
+}
